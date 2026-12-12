@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "com.febthreth.watchgame",
+    "restype": "quick_app",
+    "name": "指尖战机：手环摸鱼版",
+    "description": "✨ 核心亮点：\n🚀 丝滑点按操作：点击屏幕左右两侧，飞机平滑移动，告别滑动误触退出的烦恼！\n💥 真实物理外挂：被打中、击毁敌机时，手环会触发真实震动反馈，沉浸感直接拉满！\n🎯 自动开火：单手就能玩，你只需要专注走位。\n🏆 硬核挑战：内置 10 个层层递进的关卡，敌机越来越快，你能坚持到第几关？\n\n纯离线运行，不耗流量，无需联网。快来挑战你的最高分吧！",
+    "preview": [
+      "media/微信图片_20261211222929_36_60.jpg",
+      "media/微信图片_20261211222930_37_60.jpg",
+      "media/微信图片_20261211223056_38_60.jpg"
+    ],
+    "icon": "media/微信图片_20261211222624_35_60.webp",
+    "cover": "media/微信图片_20261211222624_35_60.jpg",
+    "author": [
+      {
+        "name": "qw1314",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.1",
+      "file_name": "downloads/com.febthreth.watchgame.release.1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb10p": {
+      "version": "1.0.1",
+      "file_name": "downloads/com.febthreth.watchgame.release.1.0.1.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {}
+}
